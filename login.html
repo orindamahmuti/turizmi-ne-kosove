@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Kosova</title>
+    <link rel = "stylesheet" href ="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+    <link rel = "stylesheet" href ="css/style.css">
+</head>
+<body>
+    <header>
+        <a class = "logo" href = "index.html">KOSO<span>VA</span></a> 
+        <nav>
+            <ul>
+                <li><a href="index.html">Ballina</a></li>
+                <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+                <li><a href="destinacionet.html">Destinacionet</a></li>
+                <li><a href="login.html" class="btn-nav active">Login </a></li>
+                <li><a href="register.html" class="btn-nav-outline">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+<main>
+    <section class="box form-box">
+    <h1>Login</h1>
+
+    <form action="#" method="post">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" maxlength="60">
+        <label for="password">Fjalëkalimi</label>
+<div class="password-row">
+    <input type="password" id="password" name="password" maxlength="30">
+    <input type="button" class="btn" id="button1" value="Shfaq"
+    onclick="togglePassword('password','button1')">
+</div>
+<label class="choice">
+    <input type="checkbox" id="remember" value="po"> Më mbaj mend
+</label>
+<input type="button" class="btn" id="submit-button" value="Hyr" onclick="login()">
+<p id="message"></p>
+    </form>
+    <p>Nuk keni llogari? <a href="register.html">Regjistrohuni</a></p>
+    </section>
+</main>
+<footer>
+    <p>Zbuloni bukuritë e Kosovës.</p>
+</footer>
+<script src="js/forms.js"></script>
+</body>
+</html>
