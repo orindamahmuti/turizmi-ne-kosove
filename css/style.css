@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color:#101a27;
+    color:#ffffff;
+}
+
+header {
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background-color: #121e2e;
+}
+.logo {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 36px;
+    color: #ffffff;
+}
+.logo span {
+    color: #e8c252;
+}
+nav ul {
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0 ;
+    padding: 0;
+}
+nav li {
+    display: flex;
+    margin: 8px 12px;
+
+}
+nav a{
+    font-family:"Bebas Neue", sans-serif;
+    font-size:20px;
+    color:#ffffff;
+    padding: 8px;
+}
+nav a.btn-nav {
+    background-color:#e8c252;
+    color:#121e2e;
+    padding: 8px 20px;
+}
+nav a.btn-nav-outline {
+    border: 2px solid #e8c252;
+    color:#e8c252;
+    padding: 8px 20px;
+
+}
+nav a.active {
+    border: 2px solid #ffffff;
+
+}
+main {
+    display:flex ;
+    justify-content: center;
+    padding: 40px 15px;
+}
+.form-box {
+    width: 500px;
+    background-color: #1b283b;
+    border: 1px solid #2c3d57;
+    padding: 30px;
+
+}
+h1 {
+    font-familu:"Bebas Neue", sans-serif;
+    font-size: 48px;
+     margin:0 ;
+
+}
+form {
+    display:flex;
+    flex-direction: column;
+}
+label{
+    margin: 15px 0 8px 0 ;
+
+}
+input,
+select {
+    border: 1px solid #2c3d57;
+    font-size: 16px;
+}
+.password-row {
+    display:flex;
+
+}
+.password-row input {
+    flex: 1 1 100px;
+    width: 100px;
+}
+.password-row.btn{
+    flex: 0 0 90px;
+    width: 90px;
+    margin-left: 10px;
+
+}
+.choice {
+    display:flex;
+    align-items:center;
+    margin: 8px 0;
+}
+.choice input {
+    margin: 0 10px 0 0;
+}
+.btn{
+    background-color: #e8c252;
+    color:#121e2e;
+    border: 1px solid #e8c252;
+    font-weight: bold;
+}
+#submit-button {
+    margin-top: 20px;
+}
+a {
+    color:#e8c252;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    color:#9aa7b8;
+}
+@media screen and (max-width: 600px) {
+    header {
+        font-style: column;
+        padding: 10px;
+    }
+    nav ul { 
+        justufy-content: center;
+    }
+    nav li {
+        margin: 5px;
+    
+    }
+    .form-box {
+        width: 100%;
+        padding: 15px;
+    }
+}
