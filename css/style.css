@@ -1,4 +1,14 @@
+* {
+    box-sizing: border-box;
+}
+html {
+    height: 100%;
+}
 body {
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
     margin: 0;
     font-family: Arial, sans-serif;
     background-color:#101a27;
@@ -11,11 +21,13 @@ header {
     align-items: center;
     padding: 10px 40px;
     background-color: #121e2e;
+     border-bottom: 1px solid #26364a;
 }
 .logo {
     font-family: "Bebas Neue", sans-serif;
     font-size: 36px;
     color: #ffffff;
+    text-decoration: none;
 }
 .logo span {
     color: #e8c252;
@@ -26,6 +38,7 @@ nav ul {
     align-items: center;
     margin: 0 ;
     padding: 0;
+    list-style: none;
 }
 nav li {
     display: flex;
@@ -34,41 +47,54 @@ nav li {
 }
 nav a{
     font-family:"Bebas Neue", sans-serif;
-    font-size:20px;
+    font-size:21px;
     color:#ffffff;
+    text-decoration: none;
     padding: 8px;
 }
 nav a.btn-nav {
     background-color:#e8c252;
     color:#121e2e;
-    padding: 8px 20px;
+    padding: 6px 22px;
+    border: 2px solid #e8c252;
+    border-radius: 12px;
 }
 nav a.btn-nav-outline {
     border: 2px solid #e8c252;
+    border-radius: 12px;
     color:#e8c252;
-    padding: 8px 20px;
+    box-shadow: 0 0 14px #e8c252;
+    padding: 6px 22px;
 
 }
 nav a.active {
-    border: 2px solid #ffffff;
-
+   color: #e8c252;
 }
+nav a.btn-nav.active {
+    color:#121e2e;
+}
+
 main {
+    flex: 1;
     display:flex ;
     justify-content: center;
     padding: 40px 15px;
 }
 .form-box {
-    width: 500px;
+    width: 100%;
+    max-width: 500px;
     background-color: #1b283b;
     border: 1px solid #2c3d57;
+    border-radius: 20px;
     padding: 30px;
-
+    
 }
 h1 {
-    font-familu:"Bebas Neue", sans-serif;
+    font-family:"Bebas Neue", sans-serif;
     font-size: 48px;
-     margin:0 ;
+    font-weight: normal;
+    letter-spacing: 1px;
+     margin:0 0 10px 0;
 
 }
 form {
@@ -82,6 +108,8 @@ label{
 input,
 select {
     border: 1px solid #2c3d57;
+    border-radius: 10px;
+    padding: 12px;
     font-size: 16px;
 }
 .password-row {
@@ -92,7 +120,7 @@ select {
     flex: 1 1 100px;
     width: 100px;
 }
-.password-row.btn{
+.password-row .btn{
     flex: 0 0 90px;
     width: 90px;
     margin-left: 10px;
@@ -110,10 +138,14 @@ select {
     background-color: #e8c252;
     color:#121e2e;
     border: 1px solid #e8c252;
-    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 22px;
+    font-weight: normal;
 }
 #submit-button {
-    margin-top: 20px;
+    margin-top: 10px;
 }
 a {
     color:#e8c252;
@@ -121,22 +153,23 @@ a {
 footer {
     text-align: center;
     padding: 20px;
+    background-color: #0b121c;
     color:#9aa7b8;
 }
 @media screen and (max-width: 600px) {
     header {
-        font-style: column;
+      flex-direction: column;
         padding: 10px;
     }
     nav ul { 
-        justufy-content: center;
+        justify-content: center;
     }
     nav li {
         margin: 5px;
     
     }
     .form-box {
-        width: 100%;
         padding: 15px;
     }
 }
+  
