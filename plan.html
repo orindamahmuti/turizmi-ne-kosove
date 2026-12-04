@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plani juaj | Kosova</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/destinacionet.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">KOSO<span>VA</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+        <li><a href="destinacionet.html">Destinacionet</a></li>
+        <li><a href="login.html" class="btn-nav">Login</a></li>
+        <li><a href="register.html" class="btn-nav-outline">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content">
+      <h1>Plani juaj i udhëtimit</h1>
+      <p id="plan-summary">Ende nuk keni krijuar plan.</p>
+      <div id="plan-result"></div>
+      <p id="copy-message" role="status"></p>
+      <div class="filters">
+        <a class="btn" href="destinacionet.html#planner">Ndrysho planin</a>
+        <button type="button" class="btn btn-outline" onclick="copyPlan()">Kopjo planin</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Zbuloni bukuritë e Kosovës.</p>
+    <p><small>Foto e Rugovës: Dini Begolli</small></p>
+  </footer>
+  <script src="js/destinacionet.js"></script>
+</body>
+</html>
