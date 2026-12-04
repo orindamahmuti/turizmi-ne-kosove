@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinacionet | Kosova</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/destinacionet.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">KOSO<span>VA</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+        <li><a href="destinacionet.html" class="active">Destinacionet</a></li>
+        <li><a href="login.html" class="btn-nav">Login</a></li>
+        <li><a href="register.html" class="btn-nav-outline">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content">
+      <h1>Destinacionet</h1>
+      <input type="search" id="search" placeholder="Kërko vendin" aria-label="Kërko vendin" oninput="applyFilters()">
+
+      <div class="filters">
+        <button type="button" class="btn filter-button" id="filter-all" onclick="filterPlaces('all')">Të gjitha</button>
+        <button type="button" class="btn btn-outline filter-button" id="filter-natyre" onclick="filterPlaces('natyre')">Natyrë</button>
+        <button type="button" class="btn btn-outline filter-button" id="filter-kulture" onclick="filterPlaces('kulture')">Kulturë</button>
+        <button type="button" class="btn btn-outline filter-button" id="filter-favorite" onclick="filterPlaces('favorite')">Të preferuarat (<span id="favorite-count">0</span>)</button>
+      </div>
+      <div class="cards" id="cards"></div>
+      <p id="no-results"></p>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="visit-window">
+        <button type="button" class="visit-close" onclick="closeVisit()" aria-label="Mbyll">&times;</button>
+        <h2 id="visit-title"></h2>
+        <form id="visit-form" onsubmit="return confirmVisit()">
+          <div class="activities" id="activities"></div>
+          <div class="visit-bottom">
+            <label class="visit-field">Data e vizitës
+              <input type="date" id="visit-date" required>
+            </label>
+            <fieldset>
+              <legend>Dëshironi udhërrëfyes?</legend>
+              <label class="choice"><input type="radio" name="guide" value="Po" required> Po</label>
+              <label class="choice"><input type="radio" name="guide" value="Jo"> Jo</label>
+            </fieldset>
+            <button type="submit" class="btn">Konfirmo planin e udhëtimit</button>
+            <label class="visit-field">Shënime
+              <textarea id="visit-notes" rows="2" placeholder="Shënime apo kërkesa të veçanta..."></textarea>
+            </label>
+          </div>
+          <p id="visit-message" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="box" id="planner">
+        <h2>Planifikoni udhëtimin</h2>
+        <form action="plan.html" method="get" onsubmit="return checkPlan()">
+          <fieldset id="plan-places">
+            <legend>Zgjidhni vendet</legend>
+          </fieldset>
+          <label for="days">Sa ditë keni?</label>
+          <input type="number" id="days" name="days" min="1" max="14" value="2" required>
+          <button type="submit" class="btn">Krijo planin</button>
+          <button type="reset" class="btn btn-outline" onclick="clearPlan()">Pastro</button>
+        </form>
+        <ul id="plan"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Zbuloni bukuritë e Kosovës.</p>
+    <p><small>Foto e Rugovës: Dini Begolli</small></p>
+    <p><small>Projekt studentor: çmimet janë ilustruese.</small></p>
+  </footer>
+  <script src="js/destinacionet.js"></script>
+</body>
+</html>
