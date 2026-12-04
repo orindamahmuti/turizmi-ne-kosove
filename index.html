@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ballina | Kosova</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">KOSO<span>VA</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Ballina</a></li>
+        <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+        <li><a href="destinacionet.html">Destinacionet</a></li>
+        <li><a href="login.html" class="btn-nav">Login</a></li>
+        <li><a href="register.html" class="btn-nav-outline">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-bg" id="hero-bg" src="images/rugova.jpg" alt="">
+
+      <article class="hero-text">
+        <p class="tag" id="tag">PEJË &bull; BJESHKËT E NEMUNA</p>
+        <h1 id="title">RUGOVA</h1>
+        <p id="description">Eksploroni majat, luginat dhe shtigjet e ecjes së Bjeshkëve të Nemuna.</p>
+        <div class="hero-buttons">
+          <a class="circle gold" href="destinacionet.html" aria-label="Shiko destinacionet">&rarr;</a>
+          <a class="btn btn-outline" href="rreth-nesh.html">Rreth Nesh</a>
+        </div>
+      </article>
+
+      <div class="slide-cards">
+        <button type="button" class="slide-card selected" id="card0" onclick="showSlide(0)">
+          <img src="images/rugova.jpg" alt="Rugova">
+          <span><b>PEJË /</b>RUGOVA</span>
+        </button>
+        <button type="button" class="slide-card" id="card1" onclick="showSlide(1)">
+          <img src="images/brezovica.jpg" alt="Brezovica">
+          <span><b>SHARR /</b>BREZOVICA</span>
+        </button>
+        <button type="button" class="slide-card" id="card2" onclick="showSlide(2)">
+          <img src="images/gadime.jpg" alt="Gadime">
+          <span><b>SHPELLË /</b>GADIME</span>
+        </button>
+        <button type="button" class="slide-card" id="card3" onclick="showSlide(3)">
+          <img src="images/prizren.jpg" alt="Prizreni">
+          <span><b>HISTORIK /</b>PRIZRENI</span>
+        </button>
+        <button type="button" class="slide-card" id="card4" onclick="showSlide(4)">
+          <img src="images/gjakova.jpg" alt="Gjakova">
+          <span><b>KULTURË /</b>GJAKOVA</span>
+        </button>
+        <button type="button" class="slide-card" id="card5" onclick="showSlide(5)">
+          <img src="images/novoberda.jpg" alt="Novobërda">
+          <span><b>KULTURË /</b>NOVOBËRDA</span>
+        </button>
+      </div>
+
+      <div class="slider-bottom">
+        <div class="arrows">
+          <button type="button" class="circle" onclick="previousSlide()" aria-label="Para">&larr;</button>
+          <button type="button" class="circle" onclick="nextSlide()" aria-label="Tjetra">&rarr;</button>
+          <button type="button" class="btn" id="auto-button" onclick="toggleAuto()">Ndalo</button>
+        </div>
+        <p class="number" id="number">01</p>
+      </div>
+    </section>
+
+    <section class="content">
+      <h2>Pse ta vizitoni Kosovën?</h2>
+      <div class="cards">
+        <article class="box feature">
+          <h3>Natyrë</h3>
+          <p>Male, gryka dhe shpella për ata që duan aventurë.</p>
+        </article>
+        <article class="box feature">
+          <h3>Kulturë</h3>
+          <p>Qytete historike dhe monumente të trashëgimisë kulturore.</p>
+        </article>
+        <article class="box feature">
+          <h3>Gastronomi</h3>
+          <p>Provoni flinë, byrekun dhe gatime të tjera tradicionale.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content cta">
+      <h2>Gati për udhëtimin e radhës?</h2>
+      <p>Shikoni të gjashtë vendet dhe zgjidhni ku të shkoni.</p>
+      <a class="btn" href="destinacionet.html">Shiko destinacionet</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Zbuloni bukuritë e Kosovës.</p>
+    <p><small>Foto e Rugovës: Dini Begolli</small></p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
