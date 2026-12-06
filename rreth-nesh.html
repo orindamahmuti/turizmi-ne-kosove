@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rreth Nesh | Kosova</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/rreth-nesh.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">KOSO<span>VA</span></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ballina</a></li>
+                <li><a href="rreth-nesh.html" class="active">Rreth Nesh</a></li>
+                <li><a href="destinacionet.html">Destinacionet</a></li>
+                <li><a href="login.html" class="btn-nav">Login</a></li>
+                <li><a href="register.html" class="btn-nav-outline">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-wide">
+        <section class="hero">
+            <h1>Rreth Nesh</h1>
+            <p>Duam t'ju frymëzojmë ta zbuloni Kosovën, një vend pas tjetrit.</p>
+            <a class="btn" href="destinacionet.html">Zbulo vendet</a>
+        </section>
+
+        <section class="about-tabs">
+            <div class="tab-buttons">
+                <button type="button" class="tab-btn active" data-tab="misioni">Misioni</button>
+                <button type="button" class="tab-btn" data-tab="ofrojme">Çka ofrojmë</button>
+                <button type="button" class="tab-btn" data-tab="pergjegjesi">Turizëm me përgjegjësi</button>
+            </div>
+
+            <article class="tab-panel active" id="misioni">
+                <h2>Misioni ynë</h2>
+                <p>Të promovojmë turizmin në Kosovë duke i paraqitur vendet në mënyrë të thjeshtë dhe tërheqëse.</p>
+            </article>
+
+            <article class="tab-panel" id="ofrojme">
+                <h2>Çka ofrojmë</h2>
+                <p>Informata për destinacionet kryesore, kategori sipas interesit (natyrë, kulturë, aventurë) dhe llogari për vizitorët.</p>
+            </article>
+
+            <article class="tab-panel" id="pergjegjesi">
+                <h2>Turizëm me përgjegjësi</h2>
+                <p>Inkurajojmë vizitorët ta respektojnë natyrën, kulturën dhe komunitetet lokale gjatë udhëtimit.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Zbuloni bukuritë e Kosovës.</p>
+    </footer>
+
+    <script src="js/tabs.js"></script>
+</body>
+</html>
