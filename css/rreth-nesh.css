@@ -1,0 +1,112 @@
+.main-wide {
+  display: block;
+  padding: 0;
+}
+
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 520px;
+  padding: 60px 20px;
+  background-image: linear-gradient(rgba(16, 26, 39, 0.55), #101a27),
+                    url("../images/brezovica.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  font-size: 72px;
+  margin: 0 0 20px 0;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 0 0 20px 0;
+}
+
+.hero .btn {
+  display: inline-block;
+  text-decoration: none;
+}
+
+
+.about-tabs {
+  padding: 40px 15px 60px;
+}
+
+.tab-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+
+.tab-btn {
+  background-color: transparent;
+  color: #e8c252;
+  border: 2px solid #e8c252;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+.tab-btn.active {
+  background-color: #e8c252;
+  color: #121e2e;
+}
+
+
+.tab-panel {
+  display: none;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  text-align: center;
+  background-color: #1b283b;
+  border: 1px solid #2c3d57;
+  border-radius: 20px;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+.tab-panel h2 {
+  color: #e8c252;
+  font-size: 30px;
+  margin: 0 0 10px 0;
+}
+
+.tab-panel p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+
+@media screen and (max-width: 600px) {
+  .hero {
+    min-height: 400px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .tab-btn {
+    font-size: 18px;
+    padding: 8px 14px;
+  }
+
+  .tab-panel {
+    padding: 20px;
+  }
+}
