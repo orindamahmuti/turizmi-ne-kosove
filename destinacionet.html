@@ -38,36 +38,21 @@
     </section>
 
     <section class="visit" id="visit" aria-labelledby="visit-title">
-      <div class="visit-window">
+      <div class="visit-window"></div>
         <button type="button" class="visit-close" onclick="closeVisit()" aria-label="Mbyll">&times;</button>
         <h2 id="visit-title"></h2>
-        <form id="visit-form" onsubmit="return confirmVisit()">
-          <div class="activities" id="activities"></div>
-          <div class="visit-bottom">
-            <label class="visit-field">Data e vizitës
-              <input type="date" id="visit-date" required>
-            </label>
-            <fieldset>
-              <legend>Dëshironi udhërrëfyes?</legend>
-              <label class="choice"><input type="radio" name="guide" value="Po" required> Po</label>
-              <label class="choice"><input type="radio" name="guide" value="Jo"> Jo</label>
-            </fieldset>
-            <button type="submit" class="btn">Konfirmo planin e udhëtimit</button>
-            <button type="reset" class="btn btn-outline">Pastro</button>
-            <label class="visit-field">Shënime
-              <textarea id="visit-notes" rows="2" placeholder="Shënime apo kërkesa të veçanta..."></textarea>
-            </label>
-          </div>
-          <p id="visit-message" role="status"></p>
-        </form>
-      </div>
+        <div class="activities" id="activities"></div>
+         <div class="visit-bottom">
+         <label class="visit-field">Shënime
+    <textarea id="visit-notes" rows="2" placeholder="Shënime apo kërkesa të veçanta..."></textarea>
+       </label>
+        <a class="btn" href="plan.html">Planifiko</a>
+         </div>
     </section>
   </main>
 
   <footer>
     <p>Zbuloni bukuritë e Kosovës.</p>
-    <p><small>Foto e Rugovës: Dini Begolli</small></p>
-    <p><small>Projekt studentor: çmimet janë ilustruese.</small></p>
   </footer>
   <script src="js/destinacionet.js"></script>
 </body>
