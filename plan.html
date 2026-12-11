@@ -14,31 +14,60 @@
     <nav>
       <ul>
         <li><a href="index.html">Ballina</a></li>
+        <li><a href="register.html" class="btn-nav-outline">Register</a></li>
+        <li><a href="login.html" class="btn-nav">Login</a></li>
         <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
         <li><a href="destinacionet.html">Destinacionet</a></li>
-        <li><a href="login.html" class="btn-nav">Login</a></li>
-        <li><a href="register.html" class="btn-nav-outline">Register</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <section class="content">
-      <h1>Plani juaj i udhëtimit</h1>
-      <p id="plan-summary">Ende nuk keni krijuar plan.</p>
-      <div id="plan-result"></div>
-      <p id="copy-message" role="status"></p>
-      <div class="filters">
-        <a class="btn" href="destinacionet.html#planner">Ndrysho planin</a>
-        <button type="button" class="btn btn-outline" onclick="copyPlan()">Kopjo planin</button>
+      <h1>Planifikoni udhëtimin</h1>
+      <div class="box" id="planner">
+        <form onsubmit="return createPlan()">
+          <fieldset id="plan-places">
+            <legend>Zgjidhni vendet</legend>
+           </fieldset>
+
+          <label for="days">Sa ditë keni?</label>
+          <input type="number" id="days" min="1" max="14" required>
+          <label for="visit-date">Data e udhëtimit</label>
+          <input type="date" id="visit-date" required>
+          <fieldset id="guide"    >
+          <legend>Dëshironi udhërrëfyes?</legend>
+          <label class="choice"><input type="radio" name="guide" value="Po" required> Po</label>
+          <label class="choice"><input type="radio" name="guide" value="Jo"> Jo</label>
+          </fieldset>
+
+          <button type="submit" class="btn">Krijo planin</button>
+          <button type="reset" class="btn btn-outline" onclick="clearPlan()">Pastro</button>
+        </form>
       </div>
+      <p id="plan-summary">Ende nuk keni krijuar plan.</p>
+       <div id="plan-result"></div>
+       <div class="plan-actions">
+       <a class="btn btn-outline" href="destinacionet.html">Kthehu</a>
+       <div class="plan-right">
+        <a class="btn" href="#planner">Ndrysho planin</a>
+        <button type="button" class="btn btn-outline" onclick="reserve()">Rezervo</button>    
+           </div>
+           </div>
     </section>
   </main>
+  <section class="popup" id="popup">
+    <div class="popup-box">
+      <h2 id="popup-title"></h2>
+      <p id="popup-text"></p>
+      <button type="button" class="btn" onclick="closePopup()">Mbyll</button>
+    </div>
+  </section>
 
   <footer>
     <p>Zbuloni bukuritë e Kosovës.</p>
-    <p><small>Foto e Rugovës: Dini Begolli</small></p>
   </footer>
   <script src="js/destinacionet.js"></script>
+  <script src="js/plan.js"></script>
 </body>
 </html>
