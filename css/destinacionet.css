@@ -68,9 +68,13 @@ a.btn {
 
 .card h2 { color: #e8c252; }
 
-.card.destination { width: 31%; }         
+.card.destination {
+   width: 31%; }         
 
-.favorite-button { margin: 12px 18px 0; }
+.favorite-button {  
+  margin: 12px 18px 0;
+   line-height: 1.5;
+}
 
 .card-buttons {
   display: flex;
@@ -150,12 +154,21 @@ a.btn {
 .visit-bottom {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-end;
   padding-top: 16px;
   border-top: 1px solid #2c3d57;
 }
 
-.visit-bottom > * { margin: 0 14px 14px 0; }
+
+.visit-bottom .btn,
+.visit-bottom textarea {
+  height: 56px;
+  box-sizing: border-box;
+}
+
+.visit-bottom textarea {
+  resize: none;
+}
 
 .visit-field {
   display: flex;
@@ -173,7 +186,6 @@ fieldset {
   border-radius: 10px;
 }
 
-.visit fieldset .choice { margin-right: 16px; }
 
 .box {
   padding: 28px;
@@ -186,7 +198,10 @@ fieldset {
 .box form { margin: 16px 0; }
 .box form > * { margin-bottom: 10px; }
 .box label, .box .choice { margin: 0 0 10px 0;}
-#plan-places .choice { margin-right: 20px; }
+#plan-places .choice,
+#guide .choice {
+  margin-right: 20px;
+}
 #plan { padding-left: 20px; }
 
 #plan-result .card { width: 420px; max-width: 100%; }
@@ -200,10 +215,6 @@ fieldset {
   font-size: 18px;
 }
 
-.card li span {
-  color: #e8c252;
-  font-weight: bold;
-}
 .card li span {
   color: #e8c252;
   font-weight: bold;
@@ -243,15 +254,60 @@ fieldset {
 }
 
 
-@media screen and (max-width: 992px) {
-  .card.destination { width: 48%; }
+.card-buttons a.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.push-right {
+  margin-left: auto;
 }
 
 @media screen and (max-width: 992px) {
   .card.destination { width: 48%; }
 }
+
 
 @media screen and (max-width: 600px) {
   .card.destination { width: 100%; margin-right: 0; }
   .content { padding: 24px 5%; }
+}
+
+.plan-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.plan-right .btn {
+  margin-left: 12px;
+}
+
+.visit .visit-bottom {
+  flex-direction: column;
+  align-items: stretch;
+   padding-top: 24px;
+}
+
+.visit .visit-bottom > * {
+  margin: 0;
+}
+
+.visit .visit-bottom .visit-field {
+  flex: none;
+  gap: 10px;
+}
+
+.visit .visit-bottom textarea {
+  height: 50px;
+  resize: none;
+}
+
+.visit .visit-bottom .btn {
+  align-self: center;
+  margin-top: 14px;
+display: flex;
+  justify-content: center;
+  align-items: center;
+
 }
