@@ -52,6 +52,9 @@ nav a{
     text-decoration: none;
     padding: 8px;
 }
+nav a:active {
+    color: #e8c252;
+}
 
 nav a.active {
     color: #e8c252;
@@ -71,7 +74,11 @@ nav a.btn-nav-outline.active {
     color: #121e2e;
     border-color: #e8c252;
 }
-
+nav a.btn-nav:active,
+nav a.btn-nav-outline:active {
+    color: #e8c252;
+    border-color: #e8c252;
+}
 main {
     flex: 1;
     display:flex ;
