@@ -37,7 +37,8 @@ function register() {
     } else if (!terms) {
         showMessage("Duhet t'i pranoni kushtet e përdorimit.");
     } else {
-        showMessage("Formulari u plotësua.");
+     document.getElementById("message").innerHTML =
+            'Formulari u plotësua. <a href="rreth-nesh.html">Vazhdo te rreth nesh</a>';
     }
 }
 
@@ -48,6 +49,7 @@ function login() {
     if (email === "" || password === "") {
         showMessage("Plotësoni emailin dhe fjalëkalimin.");
     } else {
-        showMessage("Formulari u plotësua.");
+        document.getElementById("message").innerHTML =
+            'Formulari u plotësua. <a href="rreth-nesh.html">Vazhdo te rreth nesh</a>';
     }
 }
